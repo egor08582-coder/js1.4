@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF=8">
+    <meta name="viewport" content="width=device=width">
+    <title></title>
+</head>
+
+<body> 
+    <script>
+
+        // Task 1
+        function calculateCuboidVolume(length, height, depth) {
+            return length * height * depth;
+        }
+
+        let cuboidVolume = calculateCuboidVolume(10, 5, 10);
+        console.log("Cuboid volume:", cuboidVolume); 
+
+        //Task 2
+        function calculateCylinderVolume(diameter, height) {
+        let radius = diameter / 2;
+            return Math.PI * Math.pow(radius, 2) * height;
+        }
+
+        let cylinderVolume = calculateCylinderVolume(10, 20);
+        console.log("Cylinder volume:", cylinderVolume.toFixed(2)); 
+
+        // Task 3 
+        function calculateHypotenuse(base, height) {
+            return Math.sqrt(Math.pow(base, 2) + Math.pow(height, 2));
+        }
+
+        let hypotenuse = calculateHypotenuse(3, 4);
+        console.log("Hypotenuse of the triangle:", hypotenuse); 
+
+        // Task 4
+        function calculateAverage (a, b, c, d, e, f, g) {
+            return (a + b + c + d + e + f + g) / 7;
+        }
+
+        let average = calculateAverage(2, 3, 6, 9, 20, 32, 43);
+        console.log(average);
+
+    </script>
+</body>
+</html>
